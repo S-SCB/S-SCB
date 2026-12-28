@@ -1,51 +1,37 @@
-<h1 align="center">Hi 👋 I'm Saurabh Baij</h1>
+<img src="assets/hero.svg" width="100%" alt="Saurabh Baij. I build AI agents that answer calls, write tickets and research leads. Corstrom, AI automation, Berlin.">
 
-# 💫 About Me:
-I am a fourth-year computer engineering student at Graphic Era Hill University, passionate about exploring the realms of coding, machine learning, and building robust applications.
+I'm the founder of **Corstrom**, a one-person AI automation agency, and an MSc student in Data Science, AI and Digital Business at Gisma University in Berlin. I take slow, repetitive work and build agents that do it from start to finish.
 
+**I'm looking for a Werkstudent role or internship in AI automation, in Berlin or remote.** [Message me on LinkedIn](https://www.linkedin.com/in/saurabh-baij/)
 
-## 🚀 What I'm Up To
+## Selected work
 
-- 💻 Learning about **AWS**
-- 🔧 Automating workflows using **n8n**
+<a href="https://s-scb.github.io/broker-ai-calls/"><img src="assets/voice.svg" width="100%" alt="Broker voice agents: two AI callers, German and English"></a>
 
+**[Broker voice agents](https://s-scb.github.io/broker-ai-calls/)** · A working demo for real estate brokers. One agent calls flat owners, the other calls buyers. Each call ends in a structured result that a broker can act on. In a live test call, replies took 0.9 to 1.3 seconds.
 
-Check out my [portfolio!](https://baij.co.in)
+<a href="https://github.com/S-SCB/fastapi-llm-bridge-agent"><img src="assets/tickets.svg" width="100%" alt="Teams to Jira agent: three Claude calls, one clean ticket"></a>
 
-## 🌐 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabh-baij/)
- [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/SaurabhBaij)
+**[Teams to Jira agent](https://github.com/S-SCB/fastapi-llm-bridge-agent)** · An engineering challenge, built with FastAPI and Claude, running on mock versions of the three apps. It reads Teams messages, finds the feature requests, checks Jira for duplicates and looks up the client's revenue in HubSpot. Then it writes a new ticket or adds a comment.
 
+<a href="https://github.com/S-SCB/n8n-sales-outreach-automation"><img src="assets/outreach.svg" width="100%" alt="Outreach engine: 41 nodes in n8n, one email per lead"></a>
 
-# 💻 Tech Stack
+**[Outreach engine](https://github.com/S-SCB/n8n-sales-outreach-automation)** · An n8n workflow that researches each lead with Perplexity, writes a personal opening line and adds the lead to the right email campaign. If it stops halfway, it picks up where it left off.
 
-### Languages:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+## I use this on my own work first
 
-### Frameworks & Tools:
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![ReactJS](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-F5911D?style=for-the-badge&logo=n8n&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23232F3E.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+<img src="assets/time.svg" width="100%" alt="My content process: about 6 hours by hand, under 15 minutes with the agent pipeline">
 
----
+I deployed an agent pipeline on my own content process. It cut the work from about 6 hours to under 15 minutes.
 
-<p align="center">
-🔥 Always Learning • ⚙️ Always Building • 🚀 Always Improving
-</p>
+## What I build with
 
-![Profile Views](https://visitor-badge.laobi.icu/badge?page_id=S-SCB.S-SCB)
+| | |
+|:--|:--|
+| **AI** | Claude API, OpenAI API, Claude Code, RAG, multi-agent systems |
+| **Voice** | ElevenLabs, Vapi, Retell |
+| **Automation** | n8n, Make.com, webhooks, REST APIs |
+| **Code** | Python, FastAPI, TypeScript, React, Next.js, Node.js |
+| **Data and hosting** | Supabase, PostgreSQL, MongoDB, Docker, AWS |
 
-
-
+[LinkedIn](https://www.linkedin.com/in/saurabh-baij/) · [X](https://x.com/SaurabhBaij)
